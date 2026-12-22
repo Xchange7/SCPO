@@ -1,0 +1,11 @@
+# Python 3.12, Linux x86_64, CUDA. See docs/ENVIRONMENT.md for flash-attn
+# and the editable install of the pinned verl-agent checkout.
+torch==2.8.0
+transformers==4.57.3
+vllm==0.11.0
+ray[default]==2.50.0
+numpy==2.2.6
+xformers==0.0.32.post1
+gymnasium==0.29.1
+stable-baselines3==2.6.0
+alfworld==0.4.2

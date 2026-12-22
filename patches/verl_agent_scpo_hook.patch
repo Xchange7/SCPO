@@ -1,0 +1,17 @@
+diff --git a/verl/trainer/main_ppo.py b/verl/trainer/main_ppo.py
+index ea5ca4d..de8d965 100644
+--- a/verl/trainer/main_ppo.py
++++ b/verl/trainer/main_ppo.py
+@@ -54,6 +54,12 @@ def run_ppo(config) -> None:
+ @ray.remote(num_cpus=1)  # please make sure main_task is not scheduled on head
+ class TaskRunner:
+     def run(self, config):
++        # The actor and the driver use separate Python interpreters.
++        if os.getenv("SCPO_ENABLE") == "1":
++            from scpo.integration import install_scpo_hook
++
++            install_scpo_hook()
++
+         # print initial config
+         from pprint import pprint
+ 

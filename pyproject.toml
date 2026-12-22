@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scpo"
+version = "0.1.0"
+description = "Semantic Consistency Policy Optimization for Reinforcement Learning of LLM Agents"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Peng Xu"},
+    {name = "Sijia Chen"},
+    {name = "Junzhuo Li"},
+    {name = "Xuming Hu"},
+]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+reranker = ["torch>=2.0", "transformers>=4.51,<5"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2606.25852"
+Repository = "https://github.com/Xchange7/SCPO"
+
+[tool.setuptools.packages.find]
+include = ["scpo", "scpo.*"]

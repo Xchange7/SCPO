@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite our paper if you use SCPO in your research."
+type: software
+title: "SCPO"
+authors: &authors
+  - family-names: Xu
+    given-names: Peng
+  - family-names: Chen
+    given-names: Sijia
+  - family-names: Li
+    given-names: Junzhuo
+  - family-names: Hu
+    given-names: Xuming
+license: MIT
+repository-code: "https://github.com/Xchange7/SCPO"
+preferred-citation:
+  type: article
+  title: "Semantic Consistency Policy Optimization for Reinforcement Learning of LLM Agents"
+  authors: *authors
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2606.25852"
+  url: "https://arxiv.org/abs/2606.25852"
